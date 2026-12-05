@@ -120,17 +120,7 @@ An AI-powered campus navigation application designed to help users explore and l
 
 ---
 
-## 📊 GitHub Statistics
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Navya200319&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Navya200319&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
-
-</div>
-
----
 
 ## 🤝 Let's Connect!
 
