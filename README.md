@@ -8,7 +8,7 @@ Building projects, exploring emerging technologies, and learning something new e
 
 <img src="./profile.jpg" width="150" height="150" style="border-radius:50%;" alt="Navya Koppisetti"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/navya-koppisetti-bba745422/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/navya-koppisetti-034a03339)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Navya200319)
 
 </div>
