@@ -126,7 +126,7 @@ An AI-powered campus navigation application designed to help users explore and l
 
 I'm always interested in connecting with people, learning new technologies, and collaborating on interesting projects.
 
-- 💼 LinkedIn: [Navya Koppisetti](https://www.linkedin.com/in/navya-koppisetti-bba745422/)
+- 💼 LinkedIn: [Navya Koppisetti](https://www.linkedin.com/in/navya-koppisetti-034a03339/)
 - 💻 GitHub: [Navya200319](https://github.com/Navya200319)
 - 📧 Email: navyanavya36151@gmail.com
 
